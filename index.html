@@ -883,6 +883,11 @@
       .mc-sns .sns-link:hover { color: #e8e8e8; }
       .mc-sns .sns-link:focus-visible { outline: 2px solid var(--head); outline-offset: 2px; color: #e8e8e8; }
 
+      /* メンバー「好きなもの」（出典はテキスト表記のみ・リンクなし） */
+      .member-card .mc-likes { margin-top: 12px; padding-top: 10px; border-top: 1px dotted var(--dot); }
+      .member-card .mc-likes dt { flex-basis: 68px; }
+      .member-card .mc-likes .src { color: var(--ink-faint); font-size: 12px; }
+
       /* メンバー個人ページ（#bio-rynk 等・NEWS詳細と同じページ式ルーティング） */
       .member-detail-article[hidden] { display: none; }
       .member-detail-article { max-width: 620px; margin: 0 auto; }
@@ -3302,6 +3307,12 @@
             <div class="mc-sns">
               <a class="sns-link" href="https://x.com/boku_rynk" target="_blank" rel="noopener noreferrer" aria-label="RyNKのX（@boku_rynk）を開く"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg><span>@boku_rynk</span></a>
             </div>
+            <div class="mc-likes">
+              <h3 class="section-heading qa-heading"><span class="en">FAVORITES</span><span class="jp">好きなもの</span></h3>
+              <dl>
+                <div class="mc-row"><dt>イチオシ曲</dt><dd>GRIMOIREの曲では「あましずくとマクガフィン」 <span class="src">（BARKSインタビュー・2017年）</span></dd></div>
+              </dl>
+            </div>
             <div class="mc-qa">
               <h3 class="section-heading qa-heading"><span class="en">Q&amp;A</span><span class="jp">質問集</span></h3>
               <ul class="news-list">
@@ -3349,6 +3360,17 @@
               <a class="sns-link" href="https://x.com/GRIMOIRE_Kie" target="_blank" rel="noopener noreferrer" aria-label="KieのX（@GRIMOIRE_Kie）を開く"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg><span>@GRIMOIRE_Kie</span></a>
               <a class="sns-link" href="https://www.instagram.com/grimoire_kie" target="_blank" rel="noopener noreferrer" aria-label="KieのInstagram（@grimoire_kie）を開く"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/></svg><span>@grimoire_kie</span></a>
             </div>
+            <div class="mc-likes">
+              <h3 class="section-heading qa-heading"><span class="en">FAVORITES</span><span class="jp">好きなもの</span></h3>
+              <dl>
+                <div class="mc-row"><dt>イチオシ曲</dt><dd>GRIMOIREの曲では「ねじれインサイド」 <span class="src">（BARKSインタビュー・2017年）</span></dd></div>
+                <div class="mc-row"><dt>漫画</dt><dd>「コロコロ」より「ボンボン」派 <span class="src">（X・2022-02-04）</span></dd></div>
+                <div class="mc-row"><dt>ゲーム</dt><dd>セガサターン（バーチャロン、グランディア） <span class="src">（X・2022-02-04）</span></dd></div>
+                <div class="mc-row"><dt>音楽</dt><dd>T.M.Revolution、KinKi Kids <span class="src">（X・2022-02-04）</span></dd></div>
+                <div class="mc-row"><dt>動物</dt><dd>動物に好かれる方で、寝ていると猫がお腹の上で眠りだす。ただし猫アレルギー <span class="src">（X・2022-02-22）</span></dd></div>
+                <div class="mc-row"><dt>飲み物</dt><dd>紅茶とチョコで気持ちが穏やかになる <span class="src">（X・2024-02-03）</span></dd></div>
+              </dl>
+            </div>
           </article>
           <article class="member-card member-detail-article" data-member-slug="lune" hidden>
             <div class="mc-head"><span class="mc-name">Lune</span><span class="mc-animal">[ ひつじさん ]</span><span class="mc-part">Ba.</span></div>
@@ -3376,6 +3398,13 @@
             <div class="mc-sns">
               <a class="sns-link" href="https://x.com/grimoire_lune" target="_blank" rel="noopener noreferrer" aria-label="LuneのX（@grimoire_lune）を開く"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg><span>@grimoire_lune</span></a>
               <a class="sns-link" href="https://www.instagram.com/grimoire_lune" target="_blank" rel="noopener noreferrer" aria-label="LuneのInstagram（@grimoire_lune）を開く"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/></svg><span>@grimoire_lune</span></a>
+            </div>
+            <div class="mc-likes">
+              <h3 class="section-heading qa-heading"><span class="en">FAVORITES</span><span class="jp">好きなもの</span></h3>
+              <dl>
+                <div class="mc-row"><dt>イチオシ曲</dt><dd>GRIMOIREの曲では「ゆめのまほろば」 <span class="src">（BARKSインタビュー・2017年）</span></dd></div>
+                <div class="mc-row"><dt>音色</dt><dd>ハープシコードの音色が好きでよく使っていた。「フラブジャスナハト」のイントロも、完成前はハープシコードの音色だった <span class="src">（X・2021-03-25）</span></dd></div>
+              </dl>
             </div>
           </article>
           <article class="member-card member-detail-article" data-member-slug="mel" hidden>
@@ -3405,6 +3434,17 @@
               <a class="sns-link" href="https://x.com/GRIMOIRE_Mel" target="_blank" rel="noopener noreferrer" aria-label="MelのX（@GRIMOIRE_Mel）を開く"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg><span>@GRIMOIRE_Mel</span></a>
               <a class="sns-link" href="https://www.instagram.com/mel_grimoire" target="_blank" rel="noopener noreferrer" aria-label="MelのInstagram（@mel_grimoire）を開く"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/></svg><span>@mel_grimoire</span></a>
             </div>
+            <div class="mc-likes">
+              <h3 class="section-heading qa-heading"><span class="en">FAVORITES</span><span class="jp">好きなもの</span></h3>
+              <dl>
+                <div class="mc-row"><dt>イチオシ曲</dt><dd>GRIMOIREの曲では「げんそうシンドローム」 <span class="src">（BARKSインタビュー・2017年）</span></dd></div>
+                <div class="mc-row"><dt>食べ物</dt><dd>キノコと野菜のピザが大好き <span class="src">（X・2021-11-10）</span></dd></div>
+                <div class="mc-row"><dt>好きな曲</dt><dd>Neverlandの「NIGHT PARADE」 <span class="src">（X・2021-12-14）</span></dd></div>
+                <div class="mc-row"><dt>バンド</dt><dd>サブカルエラーが好き <span class="src">（X・2023-11-28）</span></dd></div>
+                <div class="mc-row"><dt>趣味</dt><dd>お酒とタバコをやめてから、1人でカフェ巡りをしたり甘いものを食べに出かけること <span class="src">（X・2024-09-02）</span></dd></div>
+                <div class="mc-row"><dt>食べ物</dt><dd>ラーメン（おすすめのラーメン屋を募集していた） <span class="src">（X・2025-01-04）</span></dd></div>
+              </dl>
+            </div>
           </article>
           <article class="member-card member-detail-article" data-member-slug="amu" hidden>
             <div class="mc-head"><span class="mc-name">Amu</span><span class="mc-animal">[ ふくろうさん ]</span><span class="mc-part former">Gt. ／ 元メンバー</span></div>
@@ -3424,6 +3464,12 @@
               <div class="mc-row"><dt>経歴</dt><dd>LHAPLUS（歩）→ PIECE（歩）→ 超時空アンドロイド-PIECE-（歩）→ ニワカアメ（アウム）→ GRIMOIRE</dd></div>
             </dl>
             <p class="mc-leave">2018年8月25日「ぼくのなつやすみ」ファイナルをもって脱退</p>
+            <div class="mc-likes">
+              <h3 class="section-heading qa-heading"><span class="en">FAVORITES</span><span class="jp">好きなもの</span></h3>
+              <dl>
+                <div class="mc-row"><dt>イチオシ曲</dt><dd>GRIMOIREの曲では「ぼくとタルパ」 <span class="src">（BARKSインタビュー・2017年）</span></dd></div>
+              </dl>
+            </div>
             <details class="mc-sticker">
               <summary class="profile-summary">
                 <h3 class="section-heading qa-heading"><span class="en">STICKER</span><span class="jp">ステッカー</span></h3>
