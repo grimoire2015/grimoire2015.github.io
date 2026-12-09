@@ -248,6 +248,10 @@
         background: #000;
         margin: 0 0 40px;
       }
+      /* タブ欄のすぐ下に置く「ぼくたち」ヘッダー帯（公式HPのバイオグラフィーヘッダーを切り抜いたもの） */
+      .bokutachi-band { margin: -24px auto 28px; max-width: 748px; }
+      .bokutachi-band img { display: block; width: 100%; height: auto; }
+      body.niwakame .bokutachi-band { display: none; }
       .tab-list {
         display: grid;
         grid-template-columns: repeat(4, 1fr);
@@ -507,6 +511,10 @@
         font-size: 13.5px; line-height: 1.85; color: var(--ink-dim);
       }
       ol.detail-setlist li::marker { color: var(--ink-faint); font-size: 11.5px; }
+      /* 詳細プルダウン内の写真（データに photos がある公演のみ表示） */
+      .detail-photo { margin: 8px auto 4px; max-width: 320px; text-align: center; }
+      .detail-photo img { width: 100%; height: auto; border-radius: 6px; }
+      .detail-photo figcaption { margin-top: 4px; }
       .sched-detail .encore-line {
         margin: 2px 0 4px;
         font-size: 13px; color: #d3a3a3;
@@ -2800,6 +2808,10 @@
         </div>
       </nav>
 
+      <figure class="bokutachi-band" hidden>
+        <img src="assets/img-2fd07ac5a23d.jpg" alt="当時の公式サイトのバイオグラフィーに使われていたヘッダー「ぼくたち」" width="748" height="74" loading="lazy" />
+      </figure>
+
       <div class="tab-panel" id="panel-artist" data-panel="artist" role="tabpanel" aria-labelledby="tab-bio" hidden>
         <!-- ニワカアメモード BIOGRAPHY（公式HP原文） -->
         <div class="nk-only nk-bio">
@@ -2986,6 +2998,13 @@
             </figure>
           </article>
 <article class="flyer-item">
+            <h3 class="sub-head flyer-title">RyNKバースデーワンマン「おたんじょうびかい」（2018）</h3>
+            <figure class="bio-flyer">
+              <img src="assets/img-36a7bf431c2e.jpg" alt="GRIMOIRE presents RyNKバースデーワンマン「おたんじょうびかい」のフライヤー。星空を背景に三日月とGRIMOIREのロゴ、白いシルエットの「ぼく」が描かれている" width="980" height="1387" loading="lazy" />
+              <figcaption><span class="bio-flyer-detail">2018.4.22 青山 月見ル君想フ</span></figcaption>
+            </figure>
+          </article>
+<article class="flyer-item">
             <h3 class="sub-head flyer-title">RyNKバースデーワンマン Sold Out記念企画（2018）</h3>
             <figure class="bio-flyer">
               <img src="assets/img-0a2139ebe44d.jpg" alt="2018.4.22 RyNKバースデーワンマン公演のSold Out記念企画の告知画像。①RyNKのおかえしレター ②RyNKを含む6ショット撮影会" width="980" height="693" loading="lazy" />
@@ -3119,6 +3138,20 @@
             </figure>
           </article>
 <article class="flyer-item">
+            <h3 class="sub-head flyer-title">「ひとりおともだちごっこ」タイムテーブル（2019）</h3>
+            <figure class="bio-flyer">
+              <img src="assets/img-1becddf04617.jpg" alt="「ひとりおともだちごっこ」のタイムテーブル。8月10日（ひとりトピア＆ぼくとタルパ／ワールド エンド トゥリー／マイムマイム／フラブジャスナハト）と8月11日（グリモワール／ウラノメトリア／プシュコマキア／ノベルファンタジア）の2日分が載っている" width="1170" height="1654" loading="lazy" />
+              <figcaption><span class="bio-flyer-detail">2019.8.10・11 池袋RED ZONE</span></figcaption>
+            </figure>
+          </article>
+<article class="flyer-item">
+            <h3 class="sub-head flyer-title">5th Single「ばけもの」インストアイベント一覧（2019）</h3>
+            <figure class="bio-flyer">
+              <img src="assets/img-0606575abcd1.jpg" alt="5thシングル「ばけもの」リリース インストアイベントのフライヤー。ライカエジソン東京店（2019年10月12日）からfiveStars名古屋（11月29日）まで全5回の日程と内容が載っている" width="1170" height="1654" loading="lazy" />
+              <figcaption><span class="bio-flyer-detail">2019.10.12 ライカエジソン東京店／10.20 自主盤倶楽部／11.9 リトルハーツ新宿店／11.23 ライカエジソン大阪店／11.29 fiveStars（名古屋）</span></figcaption>
+            </figure>
+          </article>
+<article class="flyer-item">
             <h3 class="sub-head flyer-title">Luneバースデー ハロウィンワンマン「おかしパーティー」（2019）</h3>
             <figure class="bio-flyer">
               <img src="assets/img-a2710a3024b7.jpg" alt="Luneバースデー ハロウィンワンマン「おかしパーティー」のフライヤー。赤いハロウィン柄の枠に黒い告知パネル" width="1125" height="1590" loading="lazy" />
@@ -3140,10 +3173,24 @@
             </figure>
           </article>
 <article class="flyer-item">
+            <h3 class="sub-head flyer-title">rivabook presents「FINAL CUP 2019」（2019）</h3>
+            <figure class="bio-flyer">
+              <img src="assets/img-6c88c2d7e75c.jpg" alt="rivabook presents「FINAL CUP 2019」のフライヤー。トリのセッションバンド2019、Mの導創会、うさぎ組（Gt.Kie／Dr.Mel）など全7組のセッションバンドが載っている" width="750" height="1334" loading="lazy" />
+              <figcaption><span class="bio-flyer-detail">2019.12.29 高田馬場AREA・うさぎ組（Gt.Kie／Dr.Mel）が参加</span></figcaption>
+            </figure>
+          </article>
+<article class="flyer-item">
             <h3 class="sub-head flyer-title">2019.12/31 AREA & EDGE タイムテーブル</h3>
             <figure class="bio-flyer">
               <img src="assets/img-a3ef3436324b.jpg" alt="2019年12月31日の高田馬場AREA＆池袋EDGEのタイムテーブル。両会場の出演順とアー写が載っている" width="1170" height="1655" loading="lazy" />
               <figcaption><span class="bio-flyer-detail">2019.12.31 高田馬場AREA＆池袋EDGE・GRIMOIREはAREA 17:30〜18:00</span></figcaption>
+            </figure>
+          </article>
+<article class="flyer-item">
+            <h3 class="sub-head flyer-title">GRIMOIRE TOUR 2020「ばけもの」</h3>
+            <figure class="bio-flyer">
+              <img src="assets/img-33b06f8a7bfe.jpg" alt="GRIMOIRE TOUR 2020「ばけもの」のフライヤー。カラフルなペイント柄の背景に、心斎橋ヒルズパン工場（2020年1月25日）・名古屋Fairy Tales（1月26日）・池袋EDGE（2月2日）の日程が載っている" width="1170" height="826" loading="lazy" />
+              <figcaption><span class="bio-flyer-detail">2020.1.25 心斎橋ヒルズパン工場／1.26 名古屋Fairy Tales／2.2 池袋EDGE・全公演ペアチケット</span></figcaption>
             </figure>
           </article>
 <article class="flyer-item">
@@ -3165,6 +3212,13 @@
             <figure class="bio-flyer">
               <img src="assets/img-5b0e058e9ac6.jpg" alt="KØU Concept Live『ホンキとアソビ』のフライヤー（7月30日への延期告知版）。ACT：KØU、GUEST：RyNK（GRIMOIRE）" width="1170" height="787" loading="lazy" />
               <figcaption><span class="bio-flyer-detail">2020.7.30 渋谷LOFT HEAVEN（当初3.30予定から延期・RyNKゲスト出演予定も中止）</span></figcaption>
+            </figure>
+          </article>
+<article class="flyer-item">
+            <h3 class="sub-head flyer-title">雪見だいふくの中身になりたい人生だった presents「つばさを甘やかす会 283」（2020）</h3>
+            <figure class="bio-flyer">
+              <img src="assets/img-ffc6f710b26b.jpg" alt="「つばさを甘やかす会 283」のフライヤー。Ba.Lune（GRIMOIRE）、Gt.Ran（蟻）、Dr.Shinpei（ex.SuG）ら参加メンバーの写真と、セッション「つばさを甘やかす」の告知が載っている" width="1170" height="827" loading="lazy" />
+              <figcaption><span class="bio-flyer-detail">2020.12.10 小岩オルフェウス・Ba.Lune（GRIMOIRE）が参加</span></figcaption>
             </figure>
           </article>
 <article class="flyer-item">
@@ -3311,6 +3365,16 @@
                 <div class="mc-row"><dt>イチオシ曲</dt><dd>GRIMOIREの曲では「あましずくとマクガフィン」 <span class="src">（BARKSインタビュー・2017年）</span></dd></div>
               </dl>
             </div>
+            <details class="mc-sticker">
+              <summary class="profile-summary">
+                <h3 class="section-heading qa-heading"><span class="en">ILLUST</span><span class="jp">イラスト</span></h3>
+                <span class="chev" aria-hidden="true">▼</span>
+              </summary>
+              <figure class="bio-flyer">
+                <img src="assets/img-d045949d8c2e.jpg" alt="RyNKの公式イラスト。星柄のストライプの背景に、帽子とステッキを持ったちびキャラクター姿の「ぼく」が描かれている" width="888" height="793" loading="lazy" />
+                <figcaption><span class="bio-flyer-detail">公式イラスト（ぼく）</span></figcaption>
+              </figure>
+            </details>
             <div class="mc-qa">
               <h3 class="section-heading qa-heading"><span class="en">Q&amp;A</span><span class="jp">質問集</span></h3>
               <ul class="news-list">
@@ -3327,6 +3391,7 @@
                 <li><a class="news-link" href="#letter-20181203"><span class="n-date">2018.12.03</span><span class="n-body">きみへ</span></a></li>
                 <li><a class="news-link" href="#letter-20181231"><span class="n-date">2018.12.31</span><span class="n-body">ことしがおわるまえに</span></a></li>
                 <li><a class="news-link" href="#letter-20190420"><span class="n-date">2019.04.20</span><span class="n-body">おたんじょうびかい</span></a></li>
+                <li><a class="news-link" href="#letter-20190924"><span class="n-date">2019.09.24</span></a></li>
               </ul>
             </div>
           </article>
@@ -3369,6 +3434,16 @@
                 <div class="mc-row"><dt>飲み物</dt><dd>紅茶とチョコで気持ちが穏やかになる <span class="src">（X・2024-02-03）</span></dd></div>
               </dl>
             </div>
+            <details class="mc-sticker">
+              <summary class="profile-summary">
+                <h3 class="section-heading qa-heading"><span class="en">ILLUST</span><span class="jp">イラスト</span></h3>
+                <span class="chev" aria-hidden="true">▼</span>
+              </summary>
+              <figure class="bio-flyer">
+                <img src="assets/img-c3d54435885f.jpg" alt="Kieの公式イラスト。オオカミの耳と尻尾を持つ、ちびキャラクター姿のKie" width="1051" height="1530" loading="lazy" />
+                <figcaption><span class="bio-flyer-detail">公式イラスト（おおかみさん）</span></figcaption>
+              </figure>
+            </details>
           </article>
           <article class="member-card member-detail-article" data-member-slug="lune" hidden>
             <div class="mc-head"><span class="mc-name">Lune</span><span class="mc-animal">[ ひつじさん ]</span><span class="mc-part">Ba.</span></div>
@@ -3478,6 +3553,16 @@
                 <figcaption><span class="bio-flyer-detail">ギターに貼られていたオリジナルステッカー</span></figcaption>
               </figure>
             </details>
+            <details class="mc-sticker">
+              <summary class="profile-summary">
+                <h3 class="section-heading qa-heading"><span class="en">ILLUST</span><span class="jp">イラスト</span></h3>
+                <span class="chev" aria-hidden="true">▼</span>
+              </summary>
+              <figure class="bio-flyer">
+                <img src="assets/img-32e3cb4c331f.jpg" alt="Amuの公式イラスト。白い翼と白い衣装をまとったフクロウのAmuが、百合の花とステンドグラス風の装飾の中に描かれている" width="608" height="900" loading="lazy" />
+                <figcaption><span class="bio-flyer-detail">公式イラスト（ふくろうさん）</span></figcaption>
+              </figure>
+            </details>
           </article>
         <p class="news-back"><a href="#bio"><span aria-hidden="true">← </span>メンバー一覧へ戻る</a></p>
       </section>
@@ -3534,6 +3619,14 @@
           <h3 class="letter-detail-title">おたんじょうびかい</h3>
           <div class="letter-pages">
             <figure class="letter-page"><img src="assets/img-7a3742fd0e42.jpg" alt="RyNKの直筆手紙「おたんじょうびかい」（2019.04.20）" width="1170" height="1741" loading="lazy" tabindex="0" data-letter-zoom /></figure>
+          </div>
+        </article>
+        <article class="letter-detail-article" data-letter-slug="20190924" hidden>
+          <p class="letter-detail-date">2019.09.24</p>
+          <div class="letter-pages">
+            <figure class="letter-page"><img src="assets/img-fdd8bbbe02ad.jpg" alt="RyNKの直筆手紙（2019.09.24）1通目" width="1170" height="1709" loading="lazy" tabindex="0" data-letter-zoom /></figure>
+            <figure class="letter-page"><img src="assets/img-f7abd6b00a9e.jpg" alt="RyNKの直筆手紙（2019.09.24）2通目" width="1170" height="1692" loading="lazy" tabindex="0" data-letter-zoom /></figure>
+            <figure class="letter-page"><img src="assets/img-2782de4ff043.jpg" alt="RyNKの直筆手紙（2019.09.24）3通目" width="1170" height="1406" loading="lazy" tabindex="0" data-letter-zoom /></figure>
           </div>
         </article>
         <p class="news-back"><a href="#bio-rynk"><span aria-hidden="true">← </span>RyNKのページへ戻る</a></p>
@@ -9282,7 +9375,7 @@
         self: true の行は本人の参加記録（ツイフィール）で実施を確認できたエントリ。
         single: true の行は単一ソースのみで確認できたエントリ。
         どの印もない行は、複数の公開情報で一致が確認できたエントリ。
-        with がある行は共演者が公演名の下に表示される（withPartial: true の行は全出演者が判明していないため「共演（一部）：」と表示される）。info がある行は INFO 欄にその文言が表示される。setlist（曲名の配列）がある行は「セットリスト」として展開表示され、encore（配列）はアンコールとして併記（encoreLabel がある場合はそのラベルで表示）、encore2（配列）はアンコール2として併記（encore2Label がある場合はそのラベルで表示）、setlistNote はセトリ末尾の注記として表示される。partial がある行は部分セトリとして表示される。
+        with がある行は共演者が公演名の下に表示される（withPartial: true の行は全出演者が判明していないため「共演（一部）：」と表示される）。info がある行は INFO 欄にその文言が表示される。setlist（曲名の配列）がある行は「セットリスト」として展開表示され、encore（配列）はアンコールとして併記（encoreLabel がある場合はそのラベルで表示）、encore2（配列）はアンコール2として併記（encore2Label がある場合はそのラベルで表示）、setlistNote はセトリ末尾の注記として表示される。partial がある行は部分セトリとして表示される。photos（{img, w, h, alt, cap} の配列）がある行は「写真」として展開表示される。
         event が空文字の行は「（不明）」と表示される。
         instore: true の行はインストアイベント（種別欄に「インストア」と表示され、ライブ本数の集計からは除き、インストア込みの全件数にのみ数える）。
         niwakame: true の行はニワカアメ名義の公演（行に「ニワカアメ名義」と表示される）。
@@ -9454,7 +9547,7 @@
           { date: "2017-03-05", venue: "littleHEARTS.新宿店", event: "「フラブジャスナハト」インストアイベント（トーク&握手＆サイン会）", type: "インストア", instore: true, x: true, time: "開場 16:45 / 開演 17:00", with: "Kie / Amu / Lune / Mel", info: "スペシャル特典あり" },
           { date: "2017-03-12", venue: "ヴィレッジヴァンガード池袋サンシャインシティアルタ店", event: "「フラブジャスナハト」インストアイベント（握手＆私物サイン会）", type: "インストア", instore: true, x: true, time: "開始 15:00", info: "集合 14:45" },
           { date: "2017-04-07", venue: "タワーレコード梅田大阪マルビル店", event: "「フラブジャスナハト」インストアイベント（握手＆私物サイン会）", type: "インストア", instore: true, x: true, time: "開始 12:00", info: "集合 11:45／店内イベントスペース" },
-          { date: "2017-06-28", venue: "littleHEARTS.新宿店", event: "「グリモワール」発売記念RyNK単独イベント「ぼくとあくしゅ」", type: "インストア", instore: true, official: true, time: "開場 17:45 / 開演 18:00", ticket: "参加条件：『グリモワール』2タイプ同時購入", info: "内容：CDジャケットサイン会&握手会／特典：RyNKオリジナル缶バッジ" },
+          { date: "2017-06-28", venue: "littleHEARTS.新宿店", event: "「グリモワール」発売記念RyNK単独イベント「ぼくとあくしゅ」", type: "インストア", instore: true, official: true, time: "開場 17:45 / 開演 18:00", ticket: "参加条件：『グリモワール』2タイプ同時購入", info: "内容：CDジャケットサイン会&握手会／特典：RyNKオリジナル缶バッジ", photos: [{ img: "img-21a793baef7c.jpg", w: 510, h: 476, alt: "特典のRyNKオリジナル缶バッジ。テレビの前に座る「ぼく」のイラストが描かれている", cap: "特典：RyNKオリジナル缶バッジ" }] },
           { date: "2017-07-02", venue: "タワーレコード新宿店", event: "1st Full Album「グリモワール」発売記念インストアイベント（握手＆ジャケットサイン会）", type: "インストア", instore: true, self: true, time: "開始 17:00", info: "集合16:45／7Fヴィジュアルコーナー" },
           { date: "2017-07-09", venue: "ヴィレッジヴァンガード池袋", event: "1st Full Album「グリモワール」発売記念インストアイベント（握手＆私物サイン会）", type: "インストア", instore: true, self: true, time: "開始 17:00", info: "集合16:45" },
           { date: "2017-07-15", venue: "名古屋fiveStars", event: "1st Full Album「グリモワール」発売記念インストアイベント（トーク&握手会）", type: "インストア", instore: true, official: true, time: "開場 10:30 / 開演 11:00" },
@@ -9900,6 +9993,12 @@
           html += '<p class="partial-line"><span class="partial-label">部分セトリ：</span>' + esc(r.partial) + "</p>";
         }
         html += "</div>";
+        if (r.photos) {
+          html += '<div class="detail-block"><h4>写真</h4>' + r.photos.map(function (p) {
+            return '<figure class="detail-photo"><img src="assets/' + p.img + '" alt="' + esc(p.alt || "") + '" width="' + p.w + '" height="' + p.h + '" loading="lazy" />' +
+              (p.cap ? '<figcaption><span class="bio-flyer-detail">' + esc(p.cap) + "</span></figcaption>" : "") + "</figure>";
+          }).join("") + "</div>";
+        }
         html += "</div>";
 
         html += '<div class="sched-row"><div class="sched-label">INFO</div>' +
@@ -10415,6 +10514,9 @@
           }
           visiblePanelId = panelId;
           panels.forEach(function (p) { p.hidden = p.id !== panelId; });
+          /* 「ぼくたち」の帯は BIO 系のパネルでのみ表示する */
+          var band = document.querySelector(".bokutachi-band");
+          if (band) band.hidden = PANEL_NAV[panelId] !== "bio";
           var nav = PANEL_NAV[panelId];
           btns.forEach(function (b) {
             var on = b.getAttribute("data-nav") === nav;
@@ -11150,6 +11252,7 @@
     </script>
     <script>
       /* ファンサイト告知ポップアップ：HOMEを開いたときだけ表示する。
+         表示するのは GitHub Pages（grimoire2015.github.io＝HP）だけ。スペース版では表示しない。
          表示頻度：同じ閲覧セッション内では最初の1回だけ表示し、
          タブを切り替えてHOMEに戻っても再表示しない。
          再訪時は、前回表示から6時間以上空いている場合にだけ表示する
@@ -11160,6 +11263,8 @@
         var box = document.getElementById("fanNotice");
         var closeBtn = document.getElementById("fanNoticeClose");
         if (!box || !closeBtn) return;
+        /* HP（GitHub Pages）以外では出さない */
+        if (window.location.hostname !== "grimoire2015.github.io") return;
         var homePanel = document.getElementById("panel-home");
         var LS_KEY = "grimoire-fan-notice-last-shown";
         var SS_KEY = "grimoire-fan-notice-shown";
