@@ -896,6 +896,8 @@
       .member-card .mc-likes { margin-top: 12px; padding-top: 10px; border-top: 1px dotted var(--dot); }
       .member-card .mc-likes dt { flex-basis: 68px; }
       .member-card .mc-likes .src { color: var(--ink-faint); font-size: 12px; }
+      /* 自己紹介シートの見出し：INTRODUCTIONがスマホ幅で見切れないよう少し小さめに */
+      details.mc-sheet > summary.profile-summary .section-heading .en { font-size: clamp(23px, 6vw, 36px); letter-spacing: .16em; }
       /* 自己紹介シート：項目名の幅を広めに取る */
       .member-card .mc-sheet dt { flex-basis: 118px; }
       /* 自己紹介シート末尾の出典リスト */
