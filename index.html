@@ -953,6 +953,16 @@
 
       /* メンバー個人ページ：手紙一覧（タイトルをタップで記事ページ #letter-… へ遷移。一覧の体裁はNEWS一覧と共通） */
       .mc-letters { margin-top: 36px; }
+      .mc-messages { margin-top: 36px; }
+
+      /* メッセージの記事ページ（#message-20270101 等・手紙の記事ページと同じ方式） */
+      .message-text { margin-top: 2.2em; }
+      .message-text p {
+        margin: 0 0 1.9em; color: #999999;
+        font-size: var(--news-fs); line-height: 1.9; font-weight: 400; letter-spacing: normal;
+      }
+      .message-text p:last-child { margin-bottom: 0; }
+      .message-source { margin-top: 2.2em; color: #777777; font-size: 13px; line-height: 1.9; }
 .mc-sticker { margin-top: 36px; }
 
       /* 手紙の記事ページ（#letter-20181203 等・NEWS記事と同じページ式ルーティング） */
@@ -3608,6 +3618,12 @@
                 <li><a class="news-link" href="#letter-20190924"><span class="n-date">2019.09.24</span></a></li>
               </ul>
             </div>
+            <div class="mc-messages">
+              <h3 class="section-heading qa-heading"><span class="en">MESSAGE</span><span class="jp">メッセージ</span></h3>
+              <ul class="news-list">
+                <li><a class="news-link" href="#message-20270101"><span class="n-date">2027.01.01</span><span class="n-body">あけましておめでとうございます</span></a></li>
+              </ul>
+            </div>
           </article>
           <article class="member-card member-detail-article" data-member-slug="kie" hidden>
             <div class="mc-head"><span class="mc-name">Kie</span><span class="mc-animal">[ おおかみさん ]</span><span class="mc-part">Gt.</span></div>
@@ -3844,6 +3860,38 @@
             <figure class="letter-page"><img src="assets/img-f7abd6b00a9e.jpg" alt="RyNKの直筆手紙（2019.09.24）2通目" width="1170" height="1692" loading="lazy" tabindex="0" data-letter-zoom /></figure>
             <figure class="letter-page"><img src="assets/img-2782de4ff043.jpg" alt="RyNKの直筆手紙（2019.09.24）3通目" width="1170" height="1406" loading="lazy" tabindex="0" data-letter-zoom /></figure>
           </div>
+        </article>
+        <p class="news-back"><a href="#bio-rynk"><span aria-hidden="true">← </span>RyNKのページへ戻る</a></p>
+      </section>
+      </div>
+
+      <div class="tab-panel" id="panel-message-detail" data-panel="message-detail" role="tabpanel" aria-labelledby="tab-bio" hidden>
+      <section class="section-block" id="message-detail" aria-labelledby="message-detail-heading">
+        <h2 class="section-heading" id="message-detail-heading"><span class="en">MESSAGE</span><span class="jp">メッセージ</span></h2>
+        <article class="letter-detail-article message-detail-article" data-message-slug="20270101" hidden>
+          <p class="letter-detail-date">2027.01.01</p>
+          <h3 class="letter-detail-title">あけましておめでとうございます</h3>
+          <div class="letter-pages">
+            <figure class="letter-page"><img src="assets/img-bb46f3d8fd0d.jpg" alt="RyNKのメッセージ画像（2027.01.01）1枚目" width="1129" height="1274" loading="lazy" tabindex="0" data-letter-zoom /></figure>
+            <figure class="letter-page"><img src="assets/img-218ab36342ab.jpg" alt="RyNKのメッセージ画像（2027.01.01）2枚目" width="1122" height="1507" loading="lazy" tabindex="0" data-letter-zoom /></figure>
+            <figure class="letter-page"><img src="assets/img-e2274d241683.jpg" alt="RyNKのメッセージ画像（2027.01.01）3枚目" width="1115" height="1899" loading="lazy" tabindex="0" data-letter-zoom /></figure>
+          </div>
+          <div class="message-text">
+            <p>しばらく個人的な投稿は控えていたのですが今年は少し音楽活動に気持ちを寄せたいなと思ったりしているので性懲りも無く綴ってみています。</p>
+            <p>一昨年の10周年からまたGRIMOIREとして少しずつステージに立たせてもらえるようになって色々な想いが込み上げてきました。</p>
+            <p>バンドの軌跡やメンバーへの想いそして自分自身の現在地だったりとかリアルな「今」をすごく感じました。</p>
+            <p>10年目からのGRIMOIREとしてのライブは本当に嘘偽りなく全てが楽しくて誰に話しても同じような事を言っていた気がします。</p>
+            <p>自分の心の動きとして何よりも大きかったのはファンの人達に対する印象と向き合い方でした。しばらく活動をお休みした事でバンドはある意味シンプルで透明度の高い状態になったように思います。そんなGRIMOIREと共鳴するきみたちはとても温かくて言葉にできないほど愛おしかったです。</p>
+            <p>誰が何を好きでどんな目的でとか愛情の種類や想いの形とか数年前の自分が固執していた「在り方」みたいなものを一切取っ払ってきみたちと向き合えたような気がして。</p>
+            <p>その事が何よりも嬉しかったしそう思えた自分の事も少しだけ好きになれました。</p>
+            <p>今年は何をしようか？そんな話を自然とメンバー間で出来たのはきっとその空間で感じた「何か」がそれぞれの形であったからなんじゃないかなって思います。</p>
+            <p>めるの入院はヒヤッとしたけど無事で本当に良かった。今では連絡も取れていて少しずつ今後の話もでき始めています。悲しい出来事ではあるけどこの件でまたメンバー同士の絆が深まっているような気もしています。</p>
+            <p>そんなこんなでどうやら今年も思っていたより多くきみたちに会えそうで嬉しいです。</p>
+            <p>楽しみにしているので楽しみにしていてね。</p>
+            <p>幸せな1年になりますように。</p>
+            <p>りんく</p>
+          </div>
+          <p class="message-source">出典：X（@boku_rynk）・2027-01-01</p>
         </article>
         <p class="news-back"><a href="#bio-rynk"><span aria-hidden="true">← </span>RyNKのページへ戻る</a></p>
       </section>
@@ -10738,7 +10786,7 @@
           "discography": "disco", "artist": "bio"
         };
         var PANEL_NAV = {
-          "panel-home": "home", "panel-news": "news", "panel-news-detail": "news", "panel-member-detail": "bio", "panel-letter-detail": "bio", "panel-qa-detail": "bio", "panel-live": "live", "panel-live-detail": "live",
+          "panel-home": "home", "panel-news": "news", "panel-news-detail": "news", "panel-member-detail": "bio", "panel-letter-detail": "bio", "panel-qa-detail": "bio", "panel-message-detail": "bio", "panel-live": "live", "panel-live-detail": "live",
           "panel-artist": "bio", "panel-discography": "disco",
           "panel-media": "media", "panel-goods": "goods", "panel-contact": "contact",
           "panel-blog": "blog", "panel-link": "link"
@@ -10756,7 +10804,8 @@
           "panel-live-detail": "panel-live",
           "panel-member-detail": "panel-artist",
           "panel-letter-detail": "panel-artist",
-          "panel-qa-detail": "panel-artist"
+          "panel-qa-detail": "panel-artist",
+          "panel-message-detail": "panel-artist"
         };
         var savedListScroll = {};
         var visiblePanelId = "panel-home";
@@ -10878,6 +10927,20 @@
           scrollTop();
           return true;
         }
+        /* メッセージの記事ページ（#message-20270101 等）：詳細パネルを表示し、該当の記事だけを見せる */
+        function showMessageDetail(slug) {
+          var articles = document.querySelectorAll(".message-detail-article");
+          var found = false;
+          Array.prototype.forEach.call(articles, function (a) {
+            var on = a.getAttribute("data-message-slug") === slug;
+            a.hidden = !on;
+            if (on) found = true;
+          });
+          if (!found) return false;
+          showPanel("panel-message-detail");
+          scrollTop();
+          return true;
+        }
         /* 質問集の記事ページ（#qa-20181111）：詳細パネルを表示し、該当の記事だけを見せる */
         function showQaDetail(slug) {
           var articles = document.querySelectorAll(".qa-detail-article");
@@ -10906,6 +10969,11 @@
           }
           if (raw.indexOf("letter-") === 0) {
             if (showLetterDetail(raw.slice(7))) return;
+            if (showMemberDetail("rynk")) return;
+            showListPanel(ROUTES.bio); return;
+          }
+          if (raw.indexOf("message-") === 0) {
+            if (showMessageDetail(raw.slice(8))) return;
             if (showMemberDetail("rynk")) return;
             showListPanel(ROUTES.bio); return;
           }
