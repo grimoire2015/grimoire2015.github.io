@@ -249,6 +249,7 @@
         margin: 0 0 40px;
       }
       /* タブ欄のすぐ下に置く「ぼくたち」ヘッダー帯（公式HPのバイオグラフィーヘッダーを切り抜いたもの） */
+      .magazine-empty, .mc-magazine-empty { color: #9a9a9a; font-size: 14px; margin: 10px 0 4px; }
       .bokutachi-band { margin: -24px auto 28px; max-width: 748px; }
       .bokutachi-band img { display: block; width: 100%; height: auto; }
       body.niwakame .bokutachi-band { display: none; }
@@ -2408,7 +2409,8 @@
       body.niwakame #panel-artist .bio-intro,
       body.niwakame #panel-artist .bio-member-nav,
       body.niwakame #panel-artist #profile,
-      body.niwakame #panel-artist #flyer { display: none; }
+      body.niwakame #panel-artist #flyer,
+      body.niwakame #panel-artist #magazine { display: none; }
       .nk-bio-name { font-size: 22px; letter-spacing: .3em; margin: 18px 0 2px; }
       ul.nk-members { list-style: none; margin: 18px 0; padding: 0; }
       ul.nk-members li { border-bottom: 1px dotted #cccccc; padding: 9px 2px; font-size: 14px; }
@@ -3560,6 +3562,15 @@
           </article>
         </div>
       </details>
+      <details class="section-block profile-acc magazine-acc" id="magazine" aria-labelledby="magazine-heading">
+        <summary class="profile-summary">
+          <h2 class="section-heading" id="magazine-heading"><span class="en">MAGAZINE</span><span class="jp">掲載誌</span></h2>
+          <span class="chev" aria-hidden="true">▼</span>
+        </summary>
+        <ul class="news-list magazine-list">
+        </ul>
+        <p class="magazine-empty">まだ掲載誌の切り抜きはありません</p>
+      </details>
       </div>
 
       <div class="tab-panel" id="panel-member-detail" data-panel="member-detail" role="tabpanel" aria-labelledby="tab-bio" hidden>
@@ -3625,6 +3636,16 @@
                 </ul>
               </div>
             </details>
+        <details class="mc-magazine mc-sticker profile-acc">
+          <summary class="profile-summary">
+            <h3 class="section-heading qa-heading"><span class="en">MAGAZINE</span><span class="jp">掲載誌</span></h3>
+            <span class="chev" aria-hidden="true">▼</span>
+          </summary>
+          <ul class="news-list mc-magazine-list">
+          </ul>
+          <p class="mc-magazine-empty">まだ掲載誌の切り抜きはありません</p>
+        </details>
+        
             <details class="mc-sticker profile-acc">
               <summary class="profile-summary">
                 <h3 class="section-heading qa-heading"><span class="en">ILLUST</span><span class="jp">イラスト</span></h3>
@@ -3722,6 +3743,16 @@
                 </ul>
               </div>
             </details>
+        <details class="mc-magazine mc-sticker profile-acc">
+          <summary class="profile-summary">
+            <h3 class="section-heading qa-heading"><span class="en">MAGAZINE</span><span class="jp">掲載誌</span></h3>
+            <span class="chev" aria-hidden="true">▼</span>
+          </summary>
+          <ul class="news-list mc-magazine-list">
+          </ul>
+          <p class="mc-magazine-empty">まだ掲載誌の切り抜きはありません</p>
+        </details>
+        
             <details class="mc-sticker profile-acc">
               <summary class="profile-summary">
                 <h3 class="section-heading qa-heading"><span class="en">ILLUST</span><span class="jp">イラスト</span></h3>
@@ -3782,6 +3813,16 @@
                 </ul>
               </div>
             </details>
+        <details class="mc-magazine mc-sticker profile-acc">
+          <summary class="profile-summary">
+            <h3 class="section-heading qa-heading"><span class="en">MAGAZINE</span><span class="jp">掲載誌</span></h3>
+            <span class="chev" aria-hidden="true">▼</span>
+          </summary>
+          <ul class="news-list mc-magazine-list">
+          </ul>
+          <p class="mc-magazine-empty">まだ掲載誌の切り抜きはありません</p>
+        </details>
+        
           </article>
           <article class="member-card member-detail-article" data-member-slug="mel" hidden>
             <div class="mc-head"><span class="mc-name">Mel</span><span class="mc-animal">[ うさぎさん ]</span><span class="mc-part">Dr.</span></div>
@@ -3835,6 +3876,16 @@
                 </ul>
               </div>
             </details>
+        <details class="mc-magazine mc-sticker profile-acc">
+          <summary class="profile-summary">
+            <h3 class="section-heading qa-heading"><span class="en">MAGAZINE</span><span class="jp">掲載誌</span></h3>
+            <span class="chev" aria-hidden="true">▼</span>
+          </summary>
+          <ul class="news-list mc-magazine-list">
+          </ul>
+          <p class="mc-magazine-empty">まだ掲載誌の切り抜きはありません</p>
+        </details>
+        
           </article>
           <article class="member-card member-detail-article" data-member-slug="amu" hidden>
             <div class="mc-head"><span class="mc-name">Amu</span><span class="mc-animal">[ ふくろうさん ]</span><span class="mc-part former">Gt. ／ 元メンバー</span></div>
@@ -3870,6 +3921,16 @@
                 </ul>
               </div>
             </details>
+        <details class="mc-magazine mc-sticker profile-acc">
+          <summary class="profile-summary">
+            <h3 class="section-heading qa-heading"><span class="en">MAGAZINE</span><span class="jp">掲載誌</span></h3>
+            <span class="chev" aria-hidden="true">▼</span>
+          </summary>
+          <ul class="news-list mc-magazine-list">
+          </ul>
+          <p class="mc-magazine-empty">まだ掲載誌の切り抜きはありません</p>
+        </details>
+        
             <details class="mc-sticker profile-acc">
               <summary class="profile-summary">
                 <h3 class="section-heading qa-heading"><span class="en">STICKER</span><span class="jp">ステッカー</span></h3>
@@ -3989,6 +4050,13 @@
           <p class="message-source">出典：X（@boku_rynk）・2027-01-01</p>
         </article>
         <p class="news-back"><a href="#bio-rynk"><span aria-hidden="true">← </span>RyNKのページへ戻る</a></p>
+      </section>
+      </div>
+
+      <div class="tab-panel" id="panel-magazine-detail" data-panel="magazine-detail" role="tabpanel" aria-labelledby="tab-bio" hidden>
+      <section class="section-block" id="magazine-detail" aria-labelledby="magazine-detail-heading">
+        <h2 class="section-heading" id="magazine-detail-heading"><span class="en">MAGAZINE</span><span class="jp">掲載誌</span></h2>
+        <p class="news-back"><a href="#bio"><span aria-hidden="true">← </span>BIOへ戻る</a></p>
       </section>
       </div>
 
@@ -10881,7 +10949,7 @@
           "discography": "disco", "artist": "bio"
         };
         var PANEL_NAV = {
-          "panel-home": "home", "panel-news": "news", "panel-news-detail": "news", "panel-member-detail": "bio", "panel-letter-detail": "bio", "panel-qa-detail": "bio", "panel-message-detail": "bio", "panel-live": "live", "panel-live-detail": "live",
+          "panel-home": "home", "panel-news": "news", "panel-news-detail": "news", "panel-member-detail": "bio", "panel-letter-detail": "bio", "panel-qa-detail": "bio", "panel-message-detail": "bio", "panel-magazine-detail": "bio", "panel-live": "live", "panel-live-detail": "live",
           "panel-artist": "bio", "panel-discography": "disco",
           "panel-media": "media", "panel-goods": "goods", "panel-contact": "contact",
           "panel-blog": "blog", "panel-link": "link"
@@ -10900,7 +10968,8 @@
           "panel-member-detail": "panel-artist",
           "panel-letter-detail": "panel-artist",
           "panel-qa-detail": "panel-artist",
-          "panel-message-detail": "panel-artist"
+          "panel-message-detail": "panel-artist",
+          "panel-magazine-detail": "panel-artist"
         };
         var savedListScroll = {};
         var visiblePanelId = "panel-home";
@@ -11039,6 +11108,20 @@
           scrollTop();
           return true;
         }
+        /* 掲載誌の記事ページ（#magazine-〇〇）：詳細パネルを表示し、該当の記事だけを見せる */
+        function showMagazineDetail(slug) {
+          var articles = document.querySelectorAll(".magazine-detail-article");
+          var found = false;
+          Array.prototype.forEach.call(articles, function (a) {
+            var on = a.getAttribute("data-magazine-slug") === slug;
+            a.hidden = !on;
+            if (on) found = true;
+          });
+          if (!found) return false;
+          showPanel("panel-magazine-detail");
+          scrollTop();
+          return true;
+        }
         /* 質問集の記事ページ（#qa-20181111）：詳細パネルを表示し、該当の記事だけを見せる */
         function showQaDetail(slug) {
           var articles = document.querySelectorAll(".qa-detail-article");
@@ -11073,6 +11156,10 @@
           if (raw.indexOf("message-") === 0) {
             if (showMessageDetail(raw.slice(8))) return;
             if (showMemberDetail("rynk")) return;
+            showListPanel(ROUTES.bio); return;
+          }
+          if (raw.indexOf("magazine-") === 0) {
+            if (showMagazineDetail(raw.slice(9))) return;
             showListPanel(ROUTES.bio); return;
           }
           if (raw.indexOf("qa-") === 0) {
