@@ -2727,8 +2727,7 @@
         </nav>
       </div>
 
-      <div class="tab-panel" id="panel-home" data-panel="home" role="tabpanel" aria-labelledby="tab-home">
-      <header class="masthead">
+      <header class="masthead" id="homeMasthead">
         <h1 class="visually-hidden">GRIMOIRE（グリモア）ライブ履歴</h1>
         <div class="header-band band-bleed">
           <div class="hero-slides" role="img" aria-label="GRIMOIREのアーティスト写真13枚が3秒ごとに切り替わります ― 星空と三日月の縁取りの初期5人の写真、濃紺の星空フレームで白フードのメンバーが中央の5人の写真、シャンデリアの下で晩餐会のテーブルに並ぶ5人の写真、白レースの縁取りで洋館のソファに座る5人の写真、廃墟で三日月と星の枠に囲まれた5人の写真、軍服姿で大きな三日月と星空を背にした5人の写真、赤い星のゴシックな5人の写真、サーカス風に星の吊り飾りの下に立つ4人の写真、ペイント柄のパジャマでレンガ壁の前に立つ4人の写真、白背景にロゴを掲げた4人の写真、レンガの部屋のソファに座る4人の写真、メリーゴーランドの前に立つ4人の写真、映画館の前に立つ4人の写真。いずれもGRIMOIREのロゴ入り">
@@ -2758,6 +2757,26 @@
         <div class="number-band band-bleed">
           <img src="assets/img-972e69112323.jpg" alt="" width="750" height="110" />
         </div>
+      </header>
+
+      <nav class="tab-nav" aria-label="セクション切り替え">
+        <div class="tab-list" role="tablist">
+          <button type="button" class="tab-btn is-active" id="tab-home" role="tab" data-nav="home" data-tab="home" aria-controls="panel-home" aria-selected="true">HOME</button>
+          <button type="button" class="tab-btn" id="tab-news" role="tab" data-nav="news" data-tab="news" aria-controls="panel-news" aria-selected="false">NEWS</button>
+          <button type="button" class="tab-btn" id="tab-live" role="tab" data-nav="live" data-tab="live" aria-controls="panel-live" aria-selected="false">LIVE</button>
+          <button type="button" class="tab-btn" id="tab-bio" role="tab" data-nav="bio" data-tab="artist" aria-controls="panel-artist" aria-selected="false">BIO</button>
+          <button type="button" class="tab-btn" id="tab-disco" role="tab" data-nav="disco" data-tab="discography" aria-controls="panel-discography" aria-selected="false">DISCO</button>
+          <button type="button" class="tab-btn" id="tab-media" role="tab" data-nav="media" data-tab="media" aria-controls="panel-media" aria-selected="false">MEDIA</button>
+          <button type="button" class="tab-btn" id="tab-goods" role="tab" data-nav="goods" data-tab="goods" aria-controls="panel-goods" aria-selected="false">GOODS</button>
+          <button type="button" class="tab-btn" id="tab-contact" role="tab" data-nav="contact" data-tab="contact" aria-controls="panel-contact" aria-selected="false">CONTACT</button>
+        </div>
+      </nav>
+
+      <figure class="bokutachi-band" hidden>
+        <img src="assets/img-2fd07ac5a23d.jpg" alt="当時の公式サイトのバイオグラフィーに使われていたヘッダー「ぼくたち」" width="748" height="74" loading="lazy" />
+      </figure>
+
+      <div class="tab-panel" id="panel-home" data-panel="home" role="tabpanel" aria-labelledby="tab-home">
         <div class="home-blocks">
           <section class="home-news" aria-labelledby="home-news-heading">
             <h2 class="home-block-title" id="home-news-heading">おしらせ</h2>
@@ -2765,9 +2784,6 @@
               <li><a class="home-news-link" href="#news-20261230"><span class="n-date">2026.12.30</span><span class="n-body">Sick² 14周年企画2MAN『Sick Six Synergy』（巣鴨獅子王）</span></a></li>
               <li><a class="home-news-link" href="#news-20261208"><span class="n-date">2026.12.08</span><span class="n-body">【Dr.Melに関するお知らせ】</span></a></li>
               <li><a class="home-news-link" href="#news-20261202"><span class="n-date">2026.12.02</span><span class="n-body">【Dr.Melに関するお知らせ】</span></a></li>
-              <li><a class="home-news-link" href="#news-20261201"><span class="n-date">2026.12.01</span><span class="n-body">【チケット払い戻しのご案内】</span></a></li>
-              <li><a class="home-news-link" href="#news-20261130"><span class="n-date">2026.11.30</span><span class="n-body">公演に関するお知らせ</span></a></li>
-              <li><a class="home-news-link" href="#news-20260429"><span class="n-date">2026.04.29</span><span class="n-body">11周年ワンマン「カーテンコール」（池袋EDGE）</span></a></li>
             </ul>
             <p class="nk-note" id="nkHomeNewsEmpty">ニワカアメのおしらせはまだありません</p>
             <p class="home-more"><button type="button" class="home-more-link" data-goto-tab="tab-news">おしらせ一覧<span aria-hidden="true"> →</span></button></p>
@@ -2780,7 +2796,6 @@
             <p class="home-more"><button type="button" class="home-more-link" data-goto-tab="tab-live">ライブ一覧<span aria-hidden="true"> →</span></button></p>
           </aside>
         </div>
-      </header>
 
       <!-- ニワカアメモード HOME（公式HP再現）：左 HEADLINE NEWS 最新5件／右 MUSIC・NEXT LIVE・MOBILE -->
       <div class="nk-only nk-home">
@@ -2818,23 +2833,6 @@
         </div>
       </div>
       </div>
-
-      <nav class="tab-nav" aria-label="セクション切り替え">
-        <div class="tab-list" role="tablist">
-          <button type="button" class="tab-btn is-active" id="tab-home" role="tab" data-nav="home" data-tab="home" aria-controls="panel-home" aria-selected="true">HOME</button>
-          <button type="button" class="tab-btn" id="tab-news" role="tab" data-nav="news" data-tab="news" aria-controls="panel-news" aria-selected="false">NEWS</button>
-          <button type="button" class="tab-btn" id="tab-live" role="tab" data-nav="live" data-tab="live" aria-controls="panel-live" aria-selected="false">LIVE</button>
-          <button type="button" class="tab-btn" id="tab-bio" role="tab" data-nav="bio" data-tab="artist" aria-controls="panel-artist" aria-selected="false">BIO</button>
-          <button type="button" class="tab-btn" id="tab-disco" role="tab" data-nav="disco" data-tab="discography" aria-controls="panel-discography" aria-selected="false">DISCO</button>
-          <button type="button" class="tab-btn" id="tab-media" role="tab" data-nav="media" data-tab="media" aria-controls="panel-media" aria-selected="false">MEDIA</button>
-          <button type="button" class="tab-btn" id="tab-goods" role="tab" data-nav="goods" data-tab="goods" aria-controls="panel-goods" aria-selected="false">GOODS</button>
-          <button type="button" class="tab-btn" id="tab-contact" role="tab" data-nav="contact" data-tab="contact" aria-controls="panel-contact" aria-selected="false">CONTACT</button>
-        </div>
-      </nav>
-
-      <figure class="bokutachi-band" hidden>
-        <img src="assets/img-2fd07ac5a23d.jpg" alt="当時の公式サイトのバイオグラフィーに使われていたヘッダー「ぼくたち」" width="748" height="74" loading="lazy" />
-      </figure>
 
       <div class="tab-panel" id="panel-artist" data-panel="artist" role="tabpanel" aria-labelledby="tab-bio" hidden>
         <!-- ニワカアメモード BIOGRAPHY（公式HP原文） -->
@@ -10917,6 +10915,9 @@
           /* 「ぼくたち」の帯は BIO 系のパネルでのみ表示する */
           var band = document.querySelector(".bokutachi-band");
           if (band) band.hidden = PANEL_NAV[panelId] !== "bio";
+          /* ヒーロー（マストヘッド）は HOME パネルでのみ表示する */
+          var mh = document.getElementById("homeMasthead");
+          if (mh) mh.hidden = panelId !== "panel-home";
           var nav = PANEL_NAV[panelId];
           btns.forEach(function (b) {
             var on = b.getAttribute("data-nav") === nav;
