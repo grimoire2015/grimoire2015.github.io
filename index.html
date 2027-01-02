@@ -2185,7 +2185,8 @@
       body.niwakame .nk-note-auto { display: block; }
       /* HOME：「つぎはいつあそぶ？」はGRIMOIREの公演情報なのでモード中は隠す */
       body.niwakame .home-next { display: none; }
-      body.niwakame .home-blocks { grid-template-columns: 1fr; }
+      /* HOME：「おしらせ」はモード中は不要（NK専用のHEADLINE NEWSが別にある）ためブロックごと隠す（2027-01-02 れい指定） */
+      body.niwakame .home-blocks { display: none; }
       /* LIVE：「このページについて」はGRIMOIRE全体の解説なのでモード中は隠す */
       body.niwakame #panel-live .about { display: none; }
       /* MEDIA：モード中はGRIMOIREの一覧を隠し、ニワカアメ専用ブロック（.media-nk）だけ出す。
